@@ -14,7 +14,7 @@ Glass counters are helpful to play as cards may generate tokens.
 
 ## Rarity
 
-Rarity exists solely to help with playability.  For instance, Alchemy Water comes with 90 unique cards and 10 Water Elementals because you need 10 elementals to build a deck.
+Rarity exists solely to help with playability.  For instance, Alchemy Water comes with 90 unique cards and 10 Water Elementals.  This is because you need 10 elementals to build a JRUCS Alchemy deck.
 
 ## Printing
 
@@ -25,6 +25,8 @@ Cards are open source.  You can print your own if you like.
 New cards can be created online and printed with the JRUCS templates.  We encourage you to share them so others can use them too.
 
 ## The Mutability of Rules
+
+Rules are fluid.  The game isn't a computer program.  It has elements of role playing and negotiation.
 
 Everything that follows is a standard structure.  Particular games or cards can modify it.
 
