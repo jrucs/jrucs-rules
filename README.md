@@ -26,9 +26,7 @@ New cards can be created online and printed with the JRUCS templates.  We encour
 
 ## The Mutability of Rules
 
-Rules are fluid.  The game isn't a computer program.  It has elements of role playing and negotiation.
-
-Everything that follows is a standard structure.  Particular games or cards can modify it.
+Rules are fluid.  The game isn't a computer program.  It has elements of role playing and negotiation.  Everything that follows is a standard structure.  Particular games or cards can modify it.
 
 ## Deck Construction
 
@@ -47,8 +45,8 @@ We'd like to introduce a point system to build deck.  It's still a work in progr
 
 Card types are:
 
-* Object
-* Event
+* **Object** - Remains in play unless destroyed.
+* **Event** - One time effect that is discarded once played.
 
 Cards may belong to one or more elements.  That is a property they have determined by the resources in their cost.  Different card sets have different elemental membership.
 
@@ -56,6 +54,7 @@ Initial ideas for elements and card sets are:
 
 * **Alchemy** - Earth, Water, Air, Fire
 * **Gods** - Peaceful, Violent and Mystic
+* **Megafauna** - A single element set with large animals.  Designed to be played from a single deck.
 * **Legends of Arthur** - Medieval fantasy with demons, dragons, vampires and knights.  Binary good and evil conflict.
 * **The Hot Gates**
 * **Kingdoms** - Animal, Plant, Fungi, Protist, Archaea
@@ -64,12 +63,10 @@ Initial ideas for elements and card sets are:
 ## Turn Structure
 
 1. **Untap** - Untap your cards.
-2. **Overhead** - Pay overhead costs due.
-3. **Barter** - Trade tokens with other players.
-4. **Draw** - Draw a card from your deck.
-5. **Cast** - Play objects and events.
-6. **Combat** - Events may be played at any point.  Declare attackers.  Opponent declares defenders.  Damage is dealt and creatures die.
-7. **End** - Damage done to creatures heals.  Discard down to maximum hand size.
+2. **Overhead** - Pay overhead costs.  Trade tokens with other players.
+3. **Draw** - Draw a card from your deck.
+4. **Combat** - Play objects.  Your creatures can attack.
+5. **End** - Damage done to creatures heals.  You discard down to maximum hand size.
 
 ## Resolution
 
