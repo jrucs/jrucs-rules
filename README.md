@@ -8,19 +8,21 @@ The cards are Tarot size (2.75" x 4.75").  This gives a lot of room for art.  Th
 
 Decks can be other sizes and aspect ratios, for instance landscape.  Varied formats and backs are encouraged.  Different format decks can play one another.  Decks might even mix formats.  Rules are intended to be fluid and neogotiable.
 
-Rarity exists solely to help with playability.
-
 A deck is packaged as 100 cards.  These come from a single element, though may include neutral cards too.  Each deck includes a complete set for that element.
 
 Glass counters are helpful to play as cards may generate tokens.
 
-## Reprints
+## Rarity
 
-Cards within the catalog can be reprinted on request for a reasonable fee.  Cards are also available online for individuals to print.
+Rarity exists solely to help with playability.  For instance, Alchemy Water comes with 90 unique cards and 10 Water Elementals because you need 10 elementals to build a deck.
+
+## Printing
+
+Cards are open source.  You can print your own if you like.
 
 ## Crowd Sourcing
 
-New cards can be created online and printed with the JRUCS templates.  We encourage you to share them back so others can use them too.
+New cards can be created online and printed with the JRUCS templates.  We encourage you to share them so others can use them too.
 
 ## The Mutability of Rules
 
@@ -37,7 +39,7 @@ A game is played with:
 
 ## Point System
 
-There is a point system to build deck.  Each player has a maximum of 100 points.  Some cards have negative point values because they're terrible.  The point system is not printed on the cards but maintained online, so values can be changed for balacing.
+We'd like to introduce a point system to build deck.  It's still a work in progress.  The idea is each player has a maximum of 100 points.  Some cards have negative point values because they're terrible.  The point system is not printed on the cards but maintained online, so values can be changed for balacing.
 
 ## Types
 
@@ -69,7 +71,7 @@ Initial ideas for elements and card sets are:
 
 ## Resolution
 
-You can only create an object on your turn.  Events can happen at any time.  They can be cast in response to both objects and events.
+You can only create an object on your turn.  Events can happen at any time.  Events can be cast in response to both objects and events.
 
 Resolution can follow one of three models:
 
