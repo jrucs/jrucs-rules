@@ -74,9 +74,9 @@ You can only create an object on your turn.  Events can happen at any time.  Eve
 
 Resolution can follow one of three models:
 
-1. Simultaneous
-2. Queue - LIFO
-3. Stack - FIFO
+1. **Simultaneous** - Concurrent batch
+2. **Queue** - Last in, First Out (LIFO)
+3. **Stack** - First in, First Out (FIFO)
 
 ## Hand Size
 
