@@ -1,4 +1,4 @@
-# jrucs-rules
+# Rules
 
 JRUCS Reconfigurable Universal Card System (JRUCS) is for playing trading card games.
 
