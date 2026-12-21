@@ -55,7 +55,7 @@ Initial ideas for elements and card sets are:
 * **Alchemy** - Earth, Water, Air, Fire
 * **Gods** - Peaceful, Violent and Mystic
 * **Megafauna** - A single element set with large animals.  Designed to be played from a single deck.
-* **Legends of Arthur** - Medieval fantasy with demons, dragons, vampires and knights.  Binary good and evil conflict.
+* **Legends of Arthur** - Medieval fantasy.  Binary good and evil conflict.
 * **The Hot Gates**
 * **Kingdoms** - Animal, Plant, Fungi, Protist, Archaea
 * **Expats** - 1920 Paris
