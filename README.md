@@ -53,7 +53,7 @@ Cards may belong to one or more elements.  That is a property they have determin
 Initial ideas for elements and card sets are:
 
 * **Alchemy** - Earth, Water, Air, Fire
-* **Gods** - Peaceful, Violent and Mystic
+* **Gods** - Grace, Wrath, and Gnosis
 * **Megafauna** - A single element set with large animals.  Designed to be played from a single deck.
 * **Legends of Arthur** - Medieval fantasy.  Binary good and evil conflict.
 * **The Hot Gates**
