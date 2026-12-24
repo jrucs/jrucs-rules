@@ -4,25 +4,21 @@ JRUCS Reconfigurable Universal Card System (JRUCS) is for playing trading card g
 
 ## Packaging
 
-The cards are Tarot size (2.75" x 4.75").  This gives a lot of room for art.  These cards are intended to be shuffled.
+Cards can be any size.  Many are Tarot size (2.75" x 4.75").  This gives a lot of room for art.  These cards are intended to be shuffled.
 
 Decks can be other sizes and aspect ratios, for instance landscape.  Varied formats and backs are encouraged.  Different format decks can play one another.  Decks might even mix formats.  Rules are intended to be fluid and neogotiable.
 
-A deck is packaged as 100 cards.  These come from a single element, though may include neutral cards too.  Each deck includes a complete set for that element.
-
-Glass counters are helpful to play as cards may generate tokens.
-
 ## Rarity
 
-Rarity exists solely to help with playability.  For instance, Alchemy Water comes with 90 unique cards and 10 Water Elementals.  This is because you need 10 elementals to build a JRUCS Alchemy deck.
+Rarity exists solely to help with playability.  For instance, Alchemy Water comes with 90 unique cards and 10 Water Elementals.  This is because you need 10 elementals to build a JRUCS Alchemy deck.  In the case of Alchemy Water, the deck comes with a complete set for Water.
 
 ## Printing
 
 Cards are open source.  You can print your own if you like.
 
-## Crowd Sourcing
+## Creating
 
-New cards can be created online and printed with the JRUCS templates.  We encourage you to share them so others can use them too.
+New cards can be created, either from scratch or by modifying an existing card.  Each card starts as a YAML description.  You can modify that or the output image.  We encourage you to share what you make so others can it too.
 
 ## The Mutability of Rules
 
@@ -41,21 +37,25 @@ A game is played with:
 
 We'd like to introduce a point system to build deck.  It's still a work in progress.  The idea is each player has a maximum of 100 points.  Some cards have negative point values because they're terrible.  The point system is not printed on the cards but maintained online, so values can be changed for balacing.
 
+This approach would help balance custom cards.  If a card simply says "win the game." It should probably cost a lot of points.  Otherwise the game won't be particularly interesting.
+
 ## Types
 
 Card types are:
 
-* **Object** - Remains in play unless destroyed.
-* **Event** - One time effect that is discarded once played.
+* **Object** - Remains in play unless destroyed.  Played only during your combat phase.
+* **Event** - One time effect that is discarded once played.  May be played at any time.
 
-Cards may belong to one or more elements.  That is a property they have determined by the resources in their cost.  Different card sets have different elemental membership.
+## Elements
+
+Cards may belong to one or more elements.  That is a property they have determined by the resources in their cost.  Different card sets may have different elements.
 
 ## Turn Structure
 
 1. **Untap** - Untap your cards.
 2. **Overhead** - Pay overhead costs.  Trade tokens with other players.
 3. **Draw** - Draw a card from your deck.
-4. **Combat** - Play objects.  Your creatures can attack.
+4. **Combat** - Play objects.  Your creatures can attack.  Creatures have an attack and defense.  Many creatures may chose to block one creature.  Unblocked damage is subtracted from you life total.
 5. **End** - Damage done to creatures heals.  You discard down to maximum hand size.
 
 ## Resolution
