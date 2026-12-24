@@ -62,7 +62,7 @@ Cards may belong to one or more elements.  That is a property they have determin
 
 Some objects have "-X/Y" in the lower right.  X is their attack.  Y is their defense.  Tap an object to attack.
 
-Many creatures may chose to block one creature.  If a creature is dealt damage equal to their defense, they are destroyed.  
+Many objects may chose to block one objects.  If an objects is dealt damage equal to their defense, they are destroyed.  
 
 Unblocked damage is subtracted from your opponent's life total.
 
