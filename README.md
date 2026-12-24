@@ -55,8 +55,16 @@ Cards may belong to one or more elements.  That is a property they have determin
 1. **Untap** - Untap your cards.
 2. **Overhead** - Pay overhead costs.  Trade tokens with other players.
 3. **Draw** - Draw a card from your deck.
-4. **Combat** - Play objects.  Your creatures can attack.  Creatures have an attack and defense.  Many creatures may chose to block one creature.  Unblocked damage is subtracted from you life total.
+4. **Combat** - Play objects and attack.
 5. **End** - Damage done to creatures heals.  You discard down to maximum hand size.
+
+## Combat
+
+Some objects have "-X/Y" in the lower right.  X is their attack.  Y is their defense.  Tap an object to attack.
+
+Many creatures may chose to block one creature.  If a creature is dealt damage equal to their defense, they are destroyed.  
+
+Unblocked damage is subtracted from your opponent's life total.
 
 ## Resolution
 
