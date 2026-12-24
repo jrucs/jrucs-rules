@@ -50,16 +50,6 @@ Card types are:
 
 Cards may belong to one or more elements.  That is a property they have determined by the resources in their cost.  Different card sets have different elemental membership.
 
-Initial ideas for elements and card sets are:
-
-* **Alchemy** - Earth, Water, Air, Fire
-* **Gods** - Grace, Wrath, and Gnosis
-* **Megafauna** - A single element set with large animals.  Designed to be played from a single deck.
-* **Legends of Arthur** - Medieval fantasy.  Binary good and evil conflict.
-* **The Hot Gates**
-* **Kingdoms** - Animal, Plant, Fungi, Protist, Archaea
-* **Expats** - 1920 Paris
-
 ## Turn Structure
 
 1. **Untap** - Untap your cards.
